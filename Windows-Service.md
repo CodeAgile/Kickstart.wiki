@@ -1,31 +1,13 @@
 ##Content
 * [[Create Windows Service and Installer with Visual Studio 2013|Windows-Service#aaa]]
 
-a
-a
-a
-a
-a
-a
-a
-a
-a
-#aa
-a
-a
-a
-a
-a
-a
-a
-##aaa
-a
-a
-a
+##Create Windows Service and Installer with Visual Studio 2013
+**下载和安装 Installer Project**
+Visual Studio 2013 不自带 Installer Project，需要另外下载和安装，下载地址如下：
+https://visualstudiogallery.msdn.microsoft.com/9abe329c-9bba-44a1-be59-0fbf6151054d?SRC=VSIDE
 
-a
-a
-a
+**创建 Windows Service 和安装工程**
+http://stackoverflow.com/questions/9021075/how-to-create-an-installer-for-a-net-windows-service-using-visual-studio
 
-aa
-###aaaa
+**实现安装服务后自动运行**
+http://stackoverflow.com/questions/1036713/automatically-start-a-windows-service-on-install

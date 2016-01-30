@@ -2,7 +2,7 @@
 * [[using Visual Studio 2013|Windows-Service#using-visual-studio-2013]]
 
 ##using Visual Studio 2013
-**下载和安装 Installer Project**
+### 下载和安装 Installer Project
 
 Visual Studio 2013 不自带 Installer Project，需要另外下载和安装，下载地址如下：
 https://visualstudiogallery.msdn.microsoft.com/9abe329c-9bba-44a1-be59-0fbf6151054d?SRC=VSIDE
